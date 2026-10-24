@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "Please cite this release when using the P41 sampling analysis."
+type: software
+title: "P41 matched-inclusion sampling: analysis code and numerical data"
+authors:
+  - family-names: Patni
+    given-names: Vivaan
+version: "1.0.0"
+date-released: 2026-11-27
+license: MIT
+repository-code: "https://github.com/vxxqv/p41-matched-inclusion-sampling"
