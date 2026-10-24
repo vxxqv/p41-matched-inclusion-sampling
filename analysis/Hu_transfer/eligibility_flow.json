@@ -1,0 +1,224 @@
+[
+  {
+    "sample": "D1_WT_1",
+    "source_metadata_cells": 1647,
+    "source_enclone_cells": 1530,
+    "source_heavy_annotations": 591,
+    "source_light_annotations": 591,
+    "unassigned_enclone_cells": 298,
+    "eligible_cells_before_depth": 441,
+    "center_sizes_before_depth": {
+      "GC1": 204,
+      "GC2": 161,
+      "GC3": 40,
+      "GC4": 36
+    },
+    "first_exclusion_reason": {
+      "no_unambiguous_two_chain_enclone_pair": 525,
+      "missing_or_nonunique_enclone_barcode": 415,
+      "missing_or_nonunique_mature_paired_annotations": 259,
+      "mature_region_coverage_or_sequence_disagreement": 7
+    },
+    "depth": 20
+  },
+  {
+    "sample": "D1_WT_2",
+    "source_metadata_cells": 390,
+    "source_enclone_cells": 1077,
+    "source_heavy_annotations": 432,
+    "source_light_annotations": 432,
+    "unassigned_enclone_cells": 815,
+    "eligible_cells_before_depth": 69,
+    "center_sizes_before_depth": {
+      "GC1": 65,
+      "GC2": 3,
+      "GC3": 1
+    },
+    "first_exclusion_reason": {
+      "missing_or_nonunique_mature_paired_annotations": 82,
+      "missing_or_nonunique_enclone_barcode": 128,
+      "no_unambiguous_two_chain_enclone_pair": 110,
+      "mature_region_coverage_or_sequence_disagreement": 1
+    },
+    "depth": 3
+  },
+  {
+    "sample": "D1_KO_1",
+    "source_metadata_cells": 2078,
+    "source_enclone_cells": 2181,
+    "source_heavy_annotations": 539,
+    "source_light_annotations": 539,
+    "unassigned_enclone_cells": 774,
+    "eligible_cells_before_depth": 256,
+    "center_sizes_before_depth": {
+      "GC1": 110,
+      "GC2": 68,
+      "GC3": 52,
+      "GC4": 26
+    },
+    "first_exclusion_reason": {
+      "no_unambiguous_two_chain_enclone_pair": 840,
+      "missing_or_nonunique_enclone_barcode": 671,
+      "missing_or_nonunique_mature_paired_annotations": 289,
+      "mature_region_coverage_or_sequence_disagreement": 22
+    },
+    "depth": 20
+  },
+  {
+    "sample": "D1_KO_2",
+    "source_metadata_cells": 707,
+    "source_enclone_cells": 1798,
+    "source_heavy_annotations": 376,
+    "source_light_annotations": 376,
+    "unassigned_enclone_cells": 1306,
+    "eligible_cells_before_depth": 89,
+    "center_sizes_before_depth": {
+      "GC1": 35,
+      "GC2": 38,
+      "GC3": 16
+    },
+    "first_exclusion_reason": {
+      "missing_or_nonunique_enclone_barcode": 215,
+      "no_unambiguous_two_chain_enclone_pair": 296,
+      "missing_or_nonunique_mature_paired_annotations": 104,
+      "mature_region_coverage_or_sequence_disagreement": 3
+    },
+    "depth": 20
+  },
+  {
+    "sample": "D2_WT",
+    "source_metadata_cells": 560,
+    "source_enclone_cells": 532,
+    "source_heavy_annotations": 90,
+    "source_light_annotations": 90,
+    "unassigned_enclone_cells": 88,
+    "eligible_cells_before_depth": 76,
+    "center_sizes_before_depth": {
+      "GC1": 14,
+      "GC2": 15,
+      "GC3": 40,
+      "GC4": 6,
+      "GC5": 1
+    },
+    "first_exclusion_reason": {
+      "no_unambiguous_two_chain_enclone_pair": 215,
+      "missing_or_nonunique_enclone_barcode": 116,
+      "missing_or_nonunique_mature_paired_annotations": 151,
+      "mature_region_coverage_or_sequence_disagreement": 2
+    },
+    "depth": 15
+  },
+  {
+    "sample": "D2_KO",
+    "source_metadata_cells": 1495,
+    "source_enclone_cells": 1331,
+    "source_heavy_annotations": 339,
+    "source_light_annotations": 339,
+    "unassigned_enclone_cells": 272,
+    "eligible_cells_before_depth": 258,
+    "center_sizes_before_depth": {
+      "GC1": 57,
+      "GC2": 108,
+      "GC3": 31,
+      "GC4": 31,
+      "GC5": 31
+    },
+    "first_exclusion_reason": {
+      "missing_or_nonunique_enclone_barcode": 436,
+      "no_unambiguous_two_chain_enclone_pair": 533,
+      "missing_or_nonunique_mature_paired_annotations": 255,
+      "mature_region_coverage_or_sequence_disagreement": 13
+    },
+    "depth": 20
+  },
+  {
+    "sample": "D3_WT_1",
+    "source_metadata_cells": 914,
+    "source_enclone_cells": 984,
+    "source_heavy_annotations": 271,
+    "source_light_annotations": 271,
+    "unassigned_enclone_cells": 297,
+    "eligible_cells_before_depth": 191,
+    "center_sizes_before_depth": {
+      "GC1": 70,
+      "GC2": 72,
+      "GC3": 39,
+      "GC4": 10
+    },
+    "first_exclusion_reason": {
+      "no_unambiguous_two_chain_enclone_pair": 213,
+      "missing_or_nonunique_enclone_barcode": 227,
+      "missing_or_nonunique_mature_paired_annotations": 278,
+      "mature_region_coverage_or_sequence_disagreement": 5
+    },
+    "depth": 20
+  },
+  {
+    "sample": "D3_WT_2",
+    "source_metadata_cells": 1058,
+    "source_enclone_cells": 1039,
+    "source_heavy_annotations": 301,
+    "source_light_annotations": 301,
+    "unassigned_enclone_cells": 258,
+    "eligible_cells_before_depth": 211,
+    "center_sizes_before_depth": {
+      "GC1": 37,
+      "GC2": 75,
+      "GC3": 53,
+      "GC4": 19,
+      "GC5": 27
+    },
+    "first_exclusion_reason": {
+      "no_unambiguous_two_chain_enclone_pair": 308,
+      "missing_or_nonunique_enclone_barcode": 277,
+      "missing_or_nonunique_mature_paired_annotations": 257,
+      "mature_region_coverage_or_sequence_disagreement": 5
+    },
+    "depth": 20
+  },
+  {
+    "sample": "D3_KO_1",
+    "source_metadata_cells": 2151,
+    "source_enclone_cells": 2391,
+    "source_heavy_annotations": 867,
+    "source_light_annotations": 867,
+    "unassigned_enclone_cells": 927,
+    "eligible_cells_before_depth": 480,
+    "center_sizes_before_depth": {
+      "GC1": 73,
+      "GC2": 190,
+      "GC3": 183,
+      "GC4": 34
+    },
+    "first_exclusion_reason": {
+      "missing_or_nonunique_enclone_barcode": 687,
+      "missing_or_nonunique_mature_paired_annotations": 263,
+      "no_unambiguous_two_chain_enclone_pair": 708,
+      "mature_region_coverage_or_sequence_disagreement": 13
+    },
+    "depth": 20
+  },
+  {
+    "sample": "D3_KO_2",
+    "source_metadata_cells": 1460,
+    "source_enclone_cells": 1605,
+    "source_heavy_annotations": 609,
+    "source_light_annotations": 606,
+    "unassigned_enclone_cells": 729,
+    "eligible_cells_before_depth": 146,
+    "center_sizes_before_depth": {
+      "GC1": 32,
+      "GC2": 34,
+      "GC3": 4,
+      "GC4": 27,
+      "GC5": 49
+    },
+    "first_exclusion_reason": {
+      "no_unambiguous_two_chain_enclone_pair": 506,
+      "missing_or_nonunique_mature_paired_annotations": 217,
+      "missing_or_nonunique_enclone_barcode": 584,
+      "mature_region_coverage_or_sequence_disagreement": 7
+    },
+    "depth": 20
+  }
+]
