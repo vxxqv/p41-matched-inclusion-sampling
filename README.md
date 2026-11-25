@@ -1,5 +1,7 @@
 # P41 matched-inclusion sampling
 
+[Versioned analysis and reproduction files](https://github.com/vxxqv/p41-matched-inclusion-sampling/releases/tag/v1.0.0)
+
 Analysis code and numerical data for comparing detection probabilities under finite-population sampling designs. The inputs are anonymous genotype counts nested within protein groups. The computations compare pooled sampling, size-weighted sampling from one center, and sampling split between two days. The code also evaluates identification bounds, paired coverage, center omissions and small exact examples.
 
 ## Run the analysis
