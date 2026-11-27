@@ -1,0 +1,52 @@
+{
+  "enclone_d1_ko_1_complete_pcell.csv": {
+    "url": "https://zenodo.org/api/records/22179887/files/enclone_d1_ko_1_complete_pcell.csv/content",
+    "size": 2222884,
+    "checksum": "md5:920a66211a89bab1b626385de0eb4167"
+  },
+  "enclone_d1_ko_2_complete_pcell.csv": {
+    "url": "https://zenodo.org/api/records/22179887/files/enclone_d1_ko_2_complete_pcell.csv/content",
+    "size": 1808644,
+    "checksum": "md5:2b12149c4cd12007dd9c2eae4c3ba699"
+  },
+  "enclone_d1_wt_1_complete_pcell.csv": {
+    "url": "https://zenodo.org/api/records/22179887/files/enclone_d1_wt_1_complete_pcell.csv/content",
+    "size": 1556455,
+    "checksum": "md5:60d4e9c9455f5299f7722102cf8ae3d2"
+  },
+  "enclone_d1_wt_2_complete_pcell.csv": {
+    "url": "https://zenodo.org/api/records/22179887/files/enclone_d1_wt_2_complete_pcell.csv/content",
+    "size": 1155195,
+    "checksum": "md5:d7e8873ef82e531f8c7e45e37a45aaa9"
+  },
+  "enclone_d2_ko_complete_pcell.csv": {
+    "url": "https://zenodo.org/api/records/22179887/files/enclone_d2_ko_complete_pcell.csv/content",
+    "size": 1309908,
+    "checksum": "md5:908bf80acc1bd1297afcab1ffae46a46"
+  },
+  "enclone_d2_wt_complete_pcell.csv": {
+    "url": "https://zenodo.org/api/records/22179887/files/enclone_d2_wt_complete_pcell.csv/content",
+    "size": 533961,
+    "checksum": "md5:2adab72a5e63514f0dcda0782395be00"
+  },
+  "enclone_d3_ko_1_complete_pcell.csv": {
+    "url": "https://zenodo.org/api/records/22179887/files/enclone_d3_ko_1_complete_pcell.csv/content",
+    "size": 2702511,
+    "checksum": "md5:d2020beeab6ca4686804c8ced9de5d29"
+  },
+  "enclone_d3_ko_2_complete_pcell.csv": {
+    "url": "https://zenodo.org/api/records/22179887/files/enclone_d3_ko_2_complete_pcell.csv/content",
+    "size": 2610985,
+    "checksum": "md5:ca8fe56cb6910d740d91e05c3c80c9dc"
+  },
+  "enclone_d3_wt_1_complete_pcell.csv": {
+    "url": "https://zenodo.org/api/records/22179887/files/enclone_d3_wt_1_complete_pcell.csv/content",
+    "size": 1111527,
+    "checksum": "md5:55a8d72bc14c37fdd01cf8d9743f39fa"
+  },
+  "enclone_d3_wt_2_complete_pcell.csv": {
+    "url": "https://zenodo.org/api/records/22179887/files/enclone_d3_wt_2_complete_pcell.csv/content",
+    "size": 1111437,
+    "checksum": "md5:efa44f1835ae9e921ae13ef149cbc574"
+  }
+}
