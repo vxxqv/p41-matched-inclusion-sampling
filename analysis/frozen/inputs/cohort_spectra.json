@@ -1,0 +1,7506 @@
+{
+  "pooled": {
+    "group": "pooled",
+    "day": "both",
+    "cell_count": 8744,
+    "protein_count": 6660,
+    "genotype_count": 7773,
+    "patterns": [
+      {
+        "genotype_sizes": [
+          1
+        ],
+        "protein_groups": 6036
+      },
+      {
+        "genotype_sizes": [
+          1,
+          1
+        ],
+        "protein_groups": 172
+      },
+      {
+        "genotype_sizes": [
+          1,
+          1,
+          1
+        ],
+        "protein_groups": 43
+      },
+      {
+        "genotype_sizes": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "protein_groups": 8
+      },
+      {
+        "genotype_sizes": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "protein_groups": 6
+      },
+      {
+        "genotype_sizes": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "protein_groups": 1
+      },
+      {
+        "genotype_sizes": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "protein_groups": 1
+      },
+      {
+        "genotype_sizes": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          2,
+          3,
+          9,
+          43
+        ],
+        "protein_groups": 1
+      },
+      {
+        "genotype_sizes": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          2,
+          2,
+          5,
+          7,
+          8,
+          11,
+          15
+        ],
+        "protein_groups": 1
+      },
+      {
+        "genotype_sizes": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          2,
+          12
+        ],
+        "protein_groups": 1
+      },
+      {
+        "genotype_sizes": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          2,
+          2,
+          2,
+          3,
+          4,
+          4,
+          4
+        ],
+        "protein_groups": 1
+      },
+      {
+        "genotype_sizes": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          2,
+          4,
+          14
+        ],
+        "protein_groups": 1
+      },
+      {
+        "genotype_sizes": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          2,
+          2,
+          2,
+          3,
+          10
+        ],
+        "protein_groups": 1
+      },
+      {
+        "genotype_sizes": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          2,
+          2,
+          2,
+          2,
+          5,
+          14
+        ],
+        "protein_groups": 1
+      },
+      {
+        "genotype_sizes": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          2,
+          2,
+          3,
+          3,
+          3,
+          6
+        ],
+        "protein_groups": 1
+      },
+      {
+        "genotype_sizes": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          2,
+          9
+        ],
+        "protein_groups": 1
+      },
+      {
+        "genotype_sizes": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          2,
+          3,
+          9
+        ],
+        "protein_groups": 1
+      },
+      {
+        "genotype_sizes": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          2
+        ],
+        "protein_groups": 1
+      },
+      {
+        "genotype_sizes": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          8
+        ],
+        "protein_groups": 1
+      },
+      {
+        "genotype_sizes": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          2
+        ],
+        "protein_groups": 1
+      },
+      {
+        "genotype_sizes": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          5
+        ],
+        "protein_groups": 1
+      },
+      {
+        "genotype_sizes": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          14
+        ],
+        "protein_groups": 1
+      },
+      {
+        "genotype_sizes": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          2
+        ],
+        "protein_groups": 1
+      },
+      {
+        "genotype_sizes": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          2,
+          2,
+          2,
+          10
+        ],
+        "protein_groups": 1
+      },
+      {
+        "genotype_sizes": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          2,
+          2,
+          3
+        ],
+        "protein_groups": 2
+      },
+      {
+        "genotype_sizes": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          2,
+          2,
+          6,
+          13
+        ],
+        "protein_groups": 1
+      },
+      {
+        "genotype_sizes": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          2,
+          3,
+          5
+        ],
+        "protein_groups": 1
+      },
+      {
+        "genotype_sizes": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          2,
+          6
+        ],
+        "protein_groups": 1
+      },
+      {
+        "genotype_sizes": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          3
+        ],
+        "protein_groups": 2
+      },
+      {
+        "genotype_sizes": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          2
+        ],
+        "protein_groups": 2
+      },
+      {
+        "genotype_sizes": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          2,
+          2,
+          8
+        ],
+        "protein_groups": 1
+      },
+      {
+        "genotype_sizes": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          2,
+          5
+        ],
+        "protein_groups": 2
+      },
+      {
+        "genotype_sizes": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          2,
+          10
+        ],
+        "protein_groups": 1
+      },
+      {
+        "genotype_sizes": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          3
+        ],
+        "protein_groups": 1
+      },
+      {
+        "genotype_sizes": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          3,
+          3
+        ],
+        "protein_groups": 1
+      },
+      {
+        "genotype_sizes": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          4
+        ],
+        "protein_groups": 1
+      },
+      {
+        "genotype_sizes": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          11
+        ],
+        "protein_groups": 1
+      },
+      {
+        "genotype_sizes": [
+          1,
+          1,
+          1,
+          1,
+          2
+        ],
+        "protein_groups": 4
+      },
+      {
+        "genotype_sizes": [
+          1,
+          1,
+          1,
+          1,
+          2,
+          2
+        ],
+        "protein_groups": 1
+      },
+      {
+        "genotype_sizes": [
+          1,
+          1,
+          1,
+          1,
+          2,
+          2,
+          4
+        ],
+        "protein_groups": 1
+      },
+      {
+        "genotype_sizes": [
+          1,
+          1,
+          1,
+          1,
+          2,
+          3
+        ],
+        "protein_groups": 1
+      },
+      {
+        "genotype_sizes": [
+          1,
+          1,
+          1,
+          1,
+          2,
+          4
+        ],
+        "protein_groups": 1
+      },
+      {
+        "genotype_sizes": [
+          1,
+          1,
+          1,
+          1,
+          2,
+          7
+        ],
+        "protein_groups": 1
+      },
+      {
+        "genotype_sizes": [
+          1,
+          1,
+          1,
+          1,
+          3
+        ],
+        "protein_groups": 4
+      },
+      {
+        "genotype_sizes": [
+          1,
+          1,
+          1,
+          1,
+          4
+        ],
+        "protein_groups": 1
+      },
+      {
+        "genotype_sizes": [
+          1,
+          1,
+          1,
+          1,
+          5
+        ],
+        "protein_groups": 4
+      },
+      {
+        "genotype_sizes": [
+          1,
+          1,
+          1,
+          1,
+          8
+        ],
+        "protein_groups": 1
+      },
+      {
+        "genotype_sizes": [
+          1,
+          1,
+          1,
+          1,
+          9
+        ],
+        "protein_groups": 1
+      },
+      {
+        "genotype_sizes": [
+          1,
+          1,
+          1,
+          1,
+          14
+        ],
+        "protein_groups": 1
+      },
+      {
+        "genotype_sizes": [
+          1,
+          1,
+          1,
+          2
+        ],
+        "protein_groups": 10
+      },
+      {
+        "genotype_sizes": [
+          1,
+          1,
+          1,
+          2,
+          6
+        ],
+        "protein_groups": 1
+      },
+      {
+        "genotype_sizes": [
+          1,
+          1,
+          1,
+          3
+        ],
+        "protein_groups": 6
+      },
+      {
+        "genotype_sizes": [
+          1,
+          1,
+          1,
+          4
+        ],
+        "protein_groups": 6
+      },
+      {
+        "genotype_sizes": [
+          1,
+          1,
+          1,
+          5
+        ],
+        "protein_groups": 3
+      },
+      {
+        "genotype_sizes": [
+          1,
+          1,
+          1,
+          6
+        ],
+        "protein_groups": 1
+      },
+      {
+        "genotype_sizes": [
+          1,
+          1,
+          2
+        ],
+        "protein_groups": 24
+      },
+      {
+        "genotype_sizes": [
+          1,
+          1,
+          2,
+          2
+        ],
+        "protein_groups": 1
+      },
+      {
+        "genotype_sizes": [
+          1,
+          1,
+          2,
+          4
+        ],
+        "protein_groups": 1
+      },
+      {
+        "genotype_sizes": [
+          1,
+          1,
+          3
+        ],
+        "protein_groups": 8
+      },
+      {
+        "genotype_sizes": [
+          1,
+          1,
+          4
+        ],
+        "protein_groups": 7
+      },
+      {
+        "genotype_sizes": [
+          1,
+          1,
+          4,
+          10
+        ],
+        "protein_groups": 1
+      },
+      {
+        "genotype_sizes": [
+          1,
+          1,
+          5
+        ],
+        "protein_groups": 3
+      },
+      {
+        "genotype_sizes": [
+          1,
+          1,
+          11
+        ],
+        "protein_groups": 1
+      },
+      {
+        "genotype_sizes": [
+          1,
+          2
+        ],
+        "protein_groups": 58
+      },
+      {
+        "genotype_sizes": [
+          1,
+          2,
+          2
+        ],
+        "protein_groups": 1
+      },
+      {
+        "genotype_sizes": [
+          1,
+          2,
+          4
+        ],
+        "protein_groups": 1
+      },
+      {
+        "genotype_sizes": [
+          1,
+          3
+        ],
+        "protein_groups": 17
+      },
+      {
+        "genotype_sizes": [
+          1,
+          4
+        ],
+        "protein_groups": 11
+      },
+      {
+        "genotype_sizes": [
+          1,
+          5
+        ],
+        "protein_groups": 1
+      },
+      {
+        "genotype_sizes": [
+          1,
+          7
+        ],
+        "protein_groups": 2
+      },
+      {
+        "genotype_sizes": [
+          1,
+          13
+        ],
+        "protein_groups": 1
+      },
+      {
+        "genotype_sizes": [
+          2
+        ],
+        "protein_groups": 135
+      },
+      {
+        "genotype_sizes": [
+          2,
+          2
+        ],
+        "protein_groups": 1
+      },
+      {
+        "genotype_sizes": [
+          2,
+          3,
+          5
+        ],
+        "protein_groups": 1
+      },
+      {
+        "genotype_sizes": [
+          3
+        ],
+        "protein_groups": 27
+      },
+      {
+        "genotype_sizes": [
+          4
+        ],
+        "protein_groups": 7
+      },
+      {
+        "genotype_sizes": [
+          5
+        ],
+        "protein_groups": 1
+      },
+      {
+        "genotype_sizes": [
+          6
+        ],
+        "protein_groups": 1
+      }
+    ]
+  },
+  "by_day": [
+    {
+      "group": "d15",
+      "day": "d15",
+      "cell_count": 3758,
+      "protein_count": 2843,
+      "genotype_count": 3316,
+      "patterns": [
+        {
+          "genotype_sizes": [
+            1
+          ],
+          "protein_groups": 2615
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1
+          ],
+          "protein_groups": 64
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1,
+            1
+          ],
+          "protein_groups": 10
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "protein_groups": 5
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            2,
+            2,
+            9,
+            34
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            11
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            2,
+            4,
+            4,
+            4
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            2,
+            7,
+            11
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            2,
+            2,
+            2,
+            10
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            2,
+            14
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            2,
+            12
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            2,
+            2,
+            9
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            8
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            14
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            2
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            2,
+            2,
+            6,
+            13
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            3
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            2
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            2,
+            2
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            2,
+            2,
+            3,
+            3
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            11
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1,
+            1,
+            1,
+            2
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1,
+            1,
+            1,
+            2,
+            2,
+            4
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1,
+            1,
+            1,
+            2,
+            7
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1,
+            1,
+            1,
+            4
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1,
+            1,
+            1,
+            5
+          ],
+          "protein_groups": 2
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1,
+            1,
+            1,
+            9
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1,
+            1,
+            2
+          ],
+          "protein_groups": 5
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1,
+            1,
+            3
+          ],
+          "protein_groups": 3
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1,
+            1,
+            4
+          ],
+          "protein_groups": 2
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1,
+            1,
+            5
+          ],
+          "protein_groups": 3
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1,
+            1,
+            6
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1,
+            2
+          ],
+          "protein_groups": 5
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1,
+            2,
+            3
+          ],
+          "protein_groups": 3
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1,
+            3
+          ],
+          "protein_groups": 6
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1,
+            4
+          ],
+          "protein_groups": 3
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1,
+            5
+          ],
+          "protein_groups": 2
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1,
+            11
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            1,
+            2
+          ],
+          "protein_groups": 23
+        },
+        {
+          "genotype_sizes": [
+            1,
+            2,
+            2
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            1,
+            2,
+            4
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            1,
+            3
+          ],
+          "protein_groups": 10
+        },
+        {
+          "genotype_sizes": [
+            1,
+            4
+          ],
+          "protein_groups": 4
+        },
+        {
+          "genotype_sizes": [
+            2
+          ],
+          "protein_groups": 39
+        },
+        {
+          "genotype_sizes": [
+            2,
+            5
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            3
+          ],
+          "protein_groups": 7
+        },
+        {
+          "genotype_sizes": [
+            4
+          ],
+          "protein_groups": 2
+        },
+        {
+          "genotype_sizes": [
+            5
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            6
+          ],
+          "protein_groups": 1
+        }
+      ]
+    },
+    {
+      "group": "d20",
+      "day": "d20",
+      "cell_count": 4986,
+      "protein_count": 3895,
+      "genotype_count": 4476,
+      "patterns": [
+        {
+          "genotype_sizes": [
+            1
+          ],
+          "protein_groups": 3486
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1
+          ],
+          "protein_groups": 111
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1,
+            1
+          ],
+          "protein_groups": 32
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "protein_groups": 6
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "protein_groups": 3
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            9
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            4,
+            5,
+            8,
+            11
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            2,
+            9
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            3,
+            3,
+            3
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            2,
+            2,
+            2,
+            4
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            4
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            2
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            2,
+            2,
+            2,
+            10
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            2,
+            3,
+            5
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            2,
+            6
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            2
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            2,
+            2,
+            8
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            2,
+            5
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            3
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            3,
+            3
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            4
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1,
+            1,
+            1,
+            2
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1,
+            1,
+            1,
+            2,
+            2,
+            2
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1,
+            1,
+            1,
+            3
+          ],
+          "protein_groups": 3
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1,
+            1,
+            1,
+            5
+          ],
+          "protein_groups": 2
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1,
+            1,
+            1,
+            14
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1,
+            1,
+            2
+          ],
+          "protein_groups": 8
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1,
+            1,
+            2,
+            2
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1,
+            1,
+            2,
+            6
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1,
+            1,
+            3
+          ],
+          "protein_groups": 3
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1,
+            1,
+            4
+          ],
+          "protein_groups": 3
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1,
+            1,
+            5
+          ],
+          "protein_groups": 2
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1,
+            1,
+            8
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1,
+            2
+          ],
+          "protein_groups": 18
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1,
+            2,
+            2
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1,
+            3
+          ],
+          "protein_groups": 4
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1,
+            4
+          ],
+          "protein_groups": 3
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1,
+            4,
+            10
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1,
+            5
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1,
+            10
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            1,
+            2
+          ],
+          "protein_groups": 36
+        },
+        {
+          "genotype_sizes": [
+            1,
+            3
+          ],
+          "protein_groups": 8
+        },
+        {
+          "genotype_sizes": [
+            1,
+            4
+          ],
+          "protein_groups": 8
+        },
+        {
+          "genotype_sizes": [
+            1,
+            5
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            1,
+            7
+          ],
+          "protein_groups": 2
+        },
+        {
+          "genotype_sizes": [
+            1,
+            13
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            2
+          ],
+          "protein_groups": 100
+        },
+        {
+          "genotype_sizes": [
+            2,
+            2
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            3
+          ],
+          "protein_groups": 22
+        },
+        {
+          "genotype_sizes": [
+            4
+          ],
+          "protein_groups": 5
+        }
+      ]
+    }
+  ],
+  "by_center": [
+    {
+      "group": "GC001",
+      "day": "d15",
+      "cell_count": 30,
+      "protein_count": 24,
+      "genotype_count": 29,
+      "patterns": [
+        {
+          "genotype_sizes": [
+            1
+          ],
+          "protein_groups": 22
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            1,
+            2
+          ],
+          "protein_groups": 1
+        }
+      ]
+    },
+    {
+      "group": "GC002",
+      "day": "d15",
+      "cell_count": 31,
+      "protein_count": 29,
+      "genotype_count": 30,
+      "patterns": [
+        {
+          "genotype_sizes": [
+            1
+          ],
+          "protein_groups": 28
+        },
+        {
+          "genotype_sizes": [
+            1,
+            2
+          ],
+          "protein_groups": 1
+        }
+      ]
+    },
+    {
+      "group": "GC003",
+      "day": "d15",
+      "cell_count": 44,
+      "protein_count": 36,
+      "genotype_count": 39,
+      "patterns": [
+        {
+          "genotype_sizes": [
+            1
+          ],
+          "protein_groups": 32
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            1,
+            2
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            1,
+            4
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            2
+          ],
+          "protein_groups": 1
+        }
+      ]
+    },
+    {
+      "group": "GC004",
+      "day": "d15",
+      "cell_count": 51,
+      "protein_count": 39,
+      "genotype_count": 41,
+      "patterns": [
+        {
+          "genotype_sizes": [
+            1
+          ],
+          "protein_groups": 38
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1,
+            11
+          ],
+          "protein_groups": 1
+        }
+      ]
+    },
+    {
+      "group": "GC005",
+      "day": "d15",
+      "cell_count": 54,
+      "protein_count": 38,
+      "genotype_count": 42,
+      "patterns": [
+        {
+          "genotype_sizes": [
+            1
+          ],
+          "protein_groups": 34
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1,
+            9
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            1,
+            3
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            3
+          ],
+          "protein_groups": 1
+        }
+      ]
+    },
+    {
+      "group": "GC006",
+      "day": "d15",
+      "cell_count": 57,
+      "protein_count": 39,
+      "genotype_count": 46,
+      "patterns": [
+        {
+          "genotype_sizes": [
+            1
+          ],
+          "protein_groups": 36
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            2,
+            10
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            2
+          ],
+          "protein_groups": 1
+        }
+      ]
+    },
+    {
+      "group": "GC007",
+      "day": "d15",
+      "cell_count": 57,
+      "protein_count": 50,
+      "genotype_count": 53,
+      "patterns": [
+        {
+          "genotype_sizes": [
+            1
+          ],
+          "protein_groups": 46
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1
+          ],
+          "protein_groups": 2
+        },
+        {
+          "genotype_sizes": [
+            1,
+            4
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            2
+          ],
+          "protein_groups": 1
+        }
+      ]
+    },
+    {
+      "group": "GC008",
+      "day": "d15",
+      "cell_count": 63,
+      "protein_count": 52,
+      "genotype_count": 60,
+      "patterns": [
+        {
+          "genotype_sizes": [
+            1
+          ],
+          "protein_groups": 49
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            3
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            1,
+            2
+          ],
+          "protein_groups": 1
+        }
+      ]
+    },
+    {
+      "group": "GC009",
+      "day": "d15",
+      "cell_count": 64,
+      "protein_count": 54,
+      "genotype_count": 61,
+      "patterns": [
+        {
+          "genotype_sizes": [
+            1
+          ],
+          "protein_groups": 50
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1,
+            1
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1,
+            2
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1,
+            3
+          ],
+          "protein_groups": 1
+        }
+      ]
+    },
+    {
+      "group": "GC010",
+      "day": "d15",
+      "cell_count": 66,
+      "protein_count": 61,
+      "genotype_count": 65,
+      "patterns": [
+        {
+          "genotype_sizes": [
+            1
+          ],
+          "protein_groups": 57
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1
+          ],
+          "protein_groups": 3
+        },
+        {
+          "genotype_sizes": [
+            1,
+            2
+          ],
+          "protein_groups": 1
+        }
+      ]
+    },
+    {
+      "group": "GC011",
+      "day": "d15",
+      "cell_count": 67,
+      "protein_count": 49,
+      "genotype_count": 60,
+      "patterns": [
+        {
+          "genotype_sizes": [
+            1
+          ],
+          "protein_groups": 45
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            3
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1,
+            1,
+            1,
+            4
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            1,
+            2
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            2
+          ],
+          "protein_groups": 1
+        }
+      ]
+    },
+    {
+      "group": "GC012",
+      "day": "d15",
+      "cell_count": 67,
+      "protein_count": 52,
+      "genotype_count": 61,
+      "patterns": [
+        {
+          "genotype_sizes": [
+            1
+          ],
+          "protein_groups": 46
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1
+          ],
+          "protein_groups": 3
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1,
+            4
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            1,
+            4
+          ],
+          "protein_groups": 1
+        }
+      ]
+    },
+    {
+      "group": "GC013",
+      "day": "d15",
+      "cell_count": 67,
+      "protein_count": 61,
+      "genotype_count": 64,
+      "patterns": [
+        {
+          "genotype_sizes": [
+            1
+          ],
+          "protein_groups": 57
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1,
+            1
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            2
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            3
+          ],
+          "protein_groups": 1
+        }
+      ]
+    },
+    {
+      "group": "GC014",
+      "day": "d15",
+      "cell_count": 68,
+      "protein_count": 63,
+      "genotype_count": 66,
+      "patterns": [
+        {
+          "genotype_sizes": [
+            1
+          ],
+          "protein_groups": 60
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1
+          ],
+          "protein_groups": 2
+        },
+        {
+          "genotype_sizes": [
+            1,
+            3
+          ],
+          "protein_groups": 1
+        }
+      ]
+    },
+    {
+      "group": "GC015",
+      "day": "d15",
+      "cell_count": 70,
+      "protein_count": 50,
+      "genotype_count": 54,
+      "patterns": [
+        {
+          "genotype_sizes": [
+            1
+          ],
+          "protein_groups": 45
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1,
+            5
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            1,
+            10
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            2
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            3
+          ],
+          "protein_groups": 1
+        }
+      ]
+    },
+    {
+      "group": "GC016",
+      "day": "d15",
+      "cell_count": 71,
+      "protein_count": 55,
+      "genotype_count": 64,
+      "patterns": [
+        {
+          "genotype_sizes": [
+            1
+          ],
+          "protein_groups": 49
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1
+          ],
+          "protein_groups": 2
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1,
+            1
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1,
+            1,
+            4
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1,
+            4
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            2
+          ],
+          "protein_groups": 1
+        }
+      ]
+    },
+    {
+      "group": "GC017",
+      "day": "d15",
+      "cell_count": 71,
+      "protein_count": 58,
+      "genotype_count": 66,
+      "patterns": [
+        {
+          "genotype_sizes": [
+            1
+          ],
+          "protein_groups": 54
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1,
+            1,
+            1,
+            5
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            2
+          ],
+          "protein_groups": 1
+        }
+      ]
+    },
+    {
+      "group": "GC018",
+      "day": "d15",
+      "cell_count": 71,
+      "protein_count": 66,
+      "genotype_count": 68,
+      "patterns": [
+        {
+          "genotype_sizes": [
+            1
+          ],
+          "protein_groups": 63
+        },
+        {
+          "genotype_sizes": [
+            1,
+            2
+          ],
+          "protein_groups": 2
+        },
+        {
+          "genotype_sizes": [
+            2
+          ],
+          "protein_groups": 1
+        }
+      ]
+    },
+    {
+      "group": "GC019",
+      "day": "d15",
+      "cell_count": 72,
+      "protein_count": 42,
+      "genotype_count": 53,
+      "patterns": [
+        {
+          "genotype_sizes": [
+            1
+          ],
+          "protein_groups": 39
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1
+          ],
+          "protein_groups": 2
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            2,
+            2,
+            6,
+            13
+          ],
+          "protein_groups": 1
+        }
+      ]
+    },
+    {
+      "group": "GC020",
+      "day": "d15",
+      "cell_count": 73,
+      "protein_count": 52,
+      "genotype_count": 66,
+      "patterns": [
+        {
+          "genotype_sizes": [
+            1
+          ],
+          "protein_groups": 45
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1,
+            1
+          ],
+          "protein_groups": 2
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            3
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1,
+            1,
+            3
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            1,
+            2
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            3
+          ],
+          "protein_groups": 1
+        }
+      ]
+    },
+    {
+      "group": "GC021",
+      "day": "d15",
+      "cell_count": 73,
+      "protein_count": 56,
+      "genotype_count": 62,
+      "patterns": [
+        {
+          "genotype_sizes": [
+            1
+          ],
+          "protein_groups": 51
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1,
+            5
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            1,
+            2
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            1,
+            3
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            1,
+            5
+          ],
+          "protein_groups": 1
+        }
+      ]
+    },
+    {
+      "group": "GC022",
+      "day": "d15",
+      "cell_count": 73,
+      "protein_count": 61,
+      "genotype_count": 70,
+      "patterns": [
+        {
+          "genotype_sizes": [
+            1
+          ],
+          "protein_groups": 54
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1
+          ],
+          "protein_groups": 3
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1,
+            2
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            1,
+            2
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            2
+          ],
+          "protein_groups": 1
+        }
+      ]
+    },
+    {
+      "group": "GC023",
+      "day": "d15",
+      "cell_count": 74,
+      "protein_count": 60,
+      "genotype_count": 65,
+      "patterns": [
+        {
+          "genotype_sizes": [
+            1
+          ],
+          "protein_groups": 52
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1
+          ],
+          "protein_groups": 2
+        },
+        {
+          "genotype_sizes": [
+            1,
+            2
+          ],
+          "protein_groups": 2
+        },
+        {
+          "genotype_sizes": [
+            1,
+            3
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            2
+          ],
+          "protein_groups": 2
+        },
+        {
+          "genotype_sizes": [
+            4
+          ],
+          "protein_groups": 1
+        }
+      ]
+    },
+    {
+      "group": "GC024",
+      "day": "d15",
+      "cell_count": 74,
+      "protein_count": 61,
+      "genotype_count": 64,
+      "patterns": [
+        {
+          "genotype_sizes": [
+            1
+          ],
+          "protein_groups": 54
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1
+          ],
+          "protein_groups": 2
+        },
+        {
+          "genotype_sizes": [
+            1,
+            4
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            2
+          ],
+          "protein_groups": 3
+        },
+        {
+          "genotype_sizes": [
+            5
+          ],
+          "protein_groups": 1
+        }
+      ]
+    },
+    {
+      "group": "GC025",
+      "day": "d15",
+      "cell_count": 75,
+      "protein_count": 54,
+      "genotype_count": 64,
+      "patterns": [
+        {
+          "genotype_sizes": [
+            1
+          ],
+          "protein_groups": 52
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            8
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1,
+            5
+          ],
+          "protein_groups": 1
+        }
+      ]
+    },
+    {
+      "group": "GC026",
+      "day": "d15",
+      "cell_count": 75,
+      "protein_count": 64,
+      "genotype_count": 66,
+      "patterns": [
+        {
+          "genotype_sizes": [
+            1
+          ],
+          "protein_groups": 58
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1
+          ],
+          "protein_groups": 2
+        },
+        {
+          "genotype_sizes": [
+            2
+          ],
+          "protein_groups": 3
+        },
+        {
+          "genotype_sizes": [
+            7
+          ],
+          "protein_groups": 1
+        }
+      ]
+    },
+    {
+      "group": "GC027",
+      "day": "d15",
+      "cell_count": 75,
+      "protein_count": 68,
+      "genotype_count": 71,
+      "patterns": [
+        {
+          "genotype_sizes": [
+            1
+          ],
+          "protein_groups": 66
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1,
+            1,
+            4
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            2
+          ],
+          "protein_groups": 1
+        }
+      ]
+    },
+    {
+      "group": "GC028",
+      "day": "d15",
+      "cell_count": 77,
+      "protein_count": 55,
+      "genotype_count": 63,
+      "patterns": [
+        {
+          "genotype_sizes": [
+            1
+          ],
+          "protein_groups": 49
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1,
+            3
+          ],
+          "protein_groups": 2
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1,
+            9
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            1,
+            2
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            2
+          ],
+          "protein_groups": 1
+        }
+      ]
+    },
+    {
+      "group": "GC029",
+      "day": "d15",
+      "cell_count": 77,
+      "protein_count": 63,
+      "genotype_count": 70,
+      "patterns": [
+        {
+          "genotype_sizes": [
+            1
+          ],
+          "protein_groups": 60
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1
+          ],
+          "protein_groups": 2
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1,
+            1,
+            1,
+            2,
+            7
+          ],
+          "protein_groups": 1
+        }
+      ]
+    },
+    {
+      "group": "GC030",
+      "day": "d15",
+      "cell_count": 78,
+      "protein_count": 56,
+      "genotype_count": 64,
+      "patterns": [
+        {
+          "genotype_sizes": [
+            1
+          ],
+          "protein_groups": 48
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1,
+            2
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1,
+            8
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            1,
+            2
+          ],
+          "protein_groups": 2
+        },
+        {
+          "genotype_sizes": [
+            1,
+            3
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            2
+          ],
+          "protein_groups": 2
+        }
+      ]
+    },
+    {
+      "group": "GC031",
+      "day": "d15",
+      "cell_count": 78,
+      "protein_count": 59,
+      "genotype_count": 66,
+      "patterns": [
+        {
+          "genotype_sizes": [
+            1
+          ],
+          "protein_groups": 54
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1,
+            1,
+            1,
+            9
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            1,
+            2
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            1,
+            3
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            2
+          ],
+          "protein_groups": 1
+        }
+      ]
+    },
+    {
+      "group": "GC032",
+      "day": "d15",
+      "cell_count": 78,
+      "protein_count": 64,
+      "genotype_count": 69,
+      "patterns": [
+        {
+          "genotype_sizes": [
+            1
+          ],
+          "protein_groups": 59
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1,
+            3
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            1,
+            3
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            1,
+            5
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            2
+          ],
+          "protein_groups": 1
+        }
+      ]
+    },
+    {
+      "group": "GC033",
+      "day": "d15",
+      "cell_count": 78,
+      "protein_count": 66,
+      "genotype_count": 72,
+      "patterns": [
+        {
+          "genotype_sizes": [
+            1
+          ],
+          "protein_groups": 63
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1,
+            1,
+            2
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1,
+            4
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            1,
+            3
+          ],
+          "protein_groups": 1
+        }
+      ]
+    },
+    {
+      "group": "GC034",
+      "day": "d15",
+      "cell_count": 78,
+      "protein_count": 70,
+      "genotype_count": 76,
+      "patterns": [
+        {
+          "genotype_sizes": [
+            1
+          ],
+          "protein_groups": 68
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            3
+          ],
+          "protein_groups": 1
+        }
+      ]
+    },
+    {
+      "group": "GC035",
+      "day": "d15",
+      "cell_count": 79,
+      "protein_count": 62,
+      "genotype_count": 69,
+      "patterns": [
+        {
+          "genotype_sizes": [
+            1
+          ],
+          "protein_groups": 52
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1
+          ],
+          "protein_groups": 2
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            1,
+            2
+          ],
+          "protein_groups": 2
+        },
+        {
+          "genotype_sizes": [
+            2
+          ],
+          "protein_groups": 2
+        },
+        {
+          "genotype_sizes": [
+            3
+          ],
+          "protein_groups": 3
+        }
+      ]
+    },
+    {
+      "group": "GC036",
+      "day": "d15",
+      "cell_count": 79,
+      "protein_count": 67,
+      "genotype_count": 72,
+      "patterns": [
+        {
+          "genotype_sizes": [
+            1
+          ],
+          "protein_groups": 63
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1,
+            1,
+            6
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            1,
+            2
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            2
+          ],
+          "protein_groups": 1
+        }
+      ]
+    },
+    {
+      "group": "GC037",
+      "day": "d15",
+      "cell_count": 79,
+      "protein_count": 69,
+      "genotype_count": 76,
+      "patterns": [
+        {
+          "genotype_sizes": [
+            1
+          ],
+          "protein_groups": 64
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1,
+            1
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1,
+            2
+          ],
+          "protein_groups": 2
+        },
+        {
+          "genotype_sizes": [
+            2
+          ],
+          "protein_groups": 1
+        }
+      ]
+    },
+    {
+      "group": "GC038",
+      "day": "d15",
+      "cell_count": 80,
+      "protein_count": 57,
+      "genotype_count": 70,
+      "patterns": [
+        {
+          "genotype_sizes": [
+            1
+          ],
+          "protein_groups": 52
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1,
+            1,
+            1,
+            2,
+            2,
+            4
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            1,
+            2
+          ],
+          "protein_groups": 2
+        },
+        {
+          "genotype_sizes": [
+            1,
+            4
+          ],
+          "protein_groups": 1
+        }
+      ]
+    },
+    {
+      "group": "GC039",
+      "day": "d15",
+      "cell_count": 80,
+      "protein_count": 68,
+      "genotype_count": 70,
+      "patterns": [
+        {
+          "genotype_sizes": [
+            1
+          ],
+          "protein_groups": 65
+        },
+        {
+          "genotype_sizes": [
+            1,
+            3
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            1,
+            4
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            6
+          ],
+          "protein_groups": 1
+        }
+      ]
+    },
+    {
+      "group": "GC040",
+      "day": "d15",
+      "cell_count": 81,
+      "protein_count": 63,
+      "genotype_count": 73,
+      "patterns": [
+        {
+          "genotype_sizes": [
+            1
+          ],
+          "protein_groups": 56
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1
+          ],
+          "protein_groups": 2
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1,
+            1,
+            1,
+            2
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1,
+            3
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            1,
+            2,
+            2
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            2
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            3
+          ],
+          "protein_groups": 1
+        }
+      ]
+    },
+    {
+      "group": "GC041",
+      "day": "d15",
+      "cell_count": 81,
+      "protein_count": 67,
+      "genotype_count": 73,
+      "patterns": [
+        {
+          "genotype_sizes": [
+            1
+          ],
+          "protein_groups": 64
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1
+          ],
+          "protein_groups": 2
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1,
+            1,
+            1,
+            9
+          ],
+          "protein_groups": 1
+        }
+      ]
+    },
+    {
+      "group": "GC042",
+      "day": "d15",
+      "cell_count": 82,
+      "protein_count": 64,
+      "genotype_count": 75,
+      "patterns": [
+        {
+          "genotype_sizes": [
+            1
+          ],
+          "protein_groups": 57
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1,
+            1
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            1,
+            2
+          ],
+          "protein_groups": 2
+        },
+        {
+          "genotype_sizes": [
+            1,
+            2,
+            2
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            1,
+            4
+          ],
+          "protein_groups": 1
+        }
+      ]
+    },
+    {
+      "group": "GC043",
+      "day": "d15",
+      "cell_count": 82,
+      "protein_count": 66,
+      "genotype_count": 76,
+      "patterns": [
+        {
+          "genotype_sizes": [
+            1
+          ],
+          "protein_groups": 59
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1
+          ],
+          "protein_groups": 2
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1,
+            1
+          ],
+          "protein_groups": 2
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1,
+            1,
+            5
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            1,
+            2
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            2
+          ],
+          "protein_groups": 1
+        }
+      ]
+    },
+    {
+      "group": "GC044",
+      "day": "d15",
+      "cell_count": 82,
+      "protein_count": 70,
+      "genotype_count": 74,
+      "patterns": [
+        {
+          "genotype_sizes": [
+            1
+          ],
+          "protein_groups": 64
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1,
+            4
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            1,
+            3
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            2
+          ],
+          "protein_groups": 3
+        }
+      ]
+    },
+    {
+      "group": "GC045",
+      "day": "d15",
+      "cell_count": 83,
+      "protein_count": 74,
+      "genotype_count": 78,
+      "patterns": [
+        {
+          "genotype_sizes": [
+            1
+          ],
+          "protein_groups": 67
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1
+          ],
+          "protein_groups": 3
+        },
+        {
+          "genotype_sizes": [
+            1,
+            2
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            2
+          ],
+          "protein_groups": 2
+        },
+        {
+          "genotype_sizes": [
+            3
+          ],
+          "protein_groups": 1
+        }
+      ]
+    },
+    {
+      "group": "GC046",
+      "day": "d15",
+      "cell_count": 83,
+      "protein_count": 74,
+      "genotype_count": 80,
+      "patterns": [
+        {
+          "genotype_sizes": [
+            1
+          ],
+          "protein_groups": 70
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            1,
+            2
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            1,
+            3
+          ],
+          "protein_groups": 1
+        }
+      ]
+    },
+    {
+      "group": "GC047",
+      "day": "d15",
+      "cell_count": 84,
+      "protein_count": 55,
+      "genotype_count": 67,
+      "patterns": [
+        {
+          "genotype_sizes": [
+            1
+          ],
+          "protein_groups": 47
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1
+          ],
+          "protein_groups": 2
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            2,
+            2
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            1,
+            2,
+            4
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            1,
+            3
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            2,
+            2
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            4
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            5
+          ],
+          "protein_groups": 1
+        }
+      ]
+    },
+    {
+      "group": "GC048",
+      "day": "d15",
+      "cell_count": 84,
+      "protein_count": 60,
+      "genotype_count": 71,
+      "patterns": [
+        {
+          "genotype_sizes": [
+            1
+          ],
+          "protein_groups": 54
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1
+          ],
+          "protein_groups": 2
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            2,
+            6
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1,
+            1,
+            4
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            2
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            4
+          ],
+          "protein_groups": 1
+        }
+      ]
+    },
+    {
+      "group": "GC049",
+      "day": "d15",
+      "cell_count": 85,
+      "protein_count": 57,
+      "genotype_count": 69,
+      "patterns": [
+        {
+          "genotype_sizes": [
+            1
+          ],
+          "protein_groups": 53
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            14
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1,
+            1,
+            3
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            1,
+            2
+          ],
+          "protein_groups": 1
+        }
+      ]
+    },
+    {
+      "group": "GC050",
+      "day": "d15",
+      "cell_count": 85,
+      "protein_count": 72,
+      "genotype_count": 79,
+      "patterns": [
+        {
+          "genotype_sizes": [
+            1
+          ],
+          "protein_groups": 64
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1
+          ],
+          "protein_groups": 3
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1,
+            2
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            1,
+            2,
+            2
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            2
+          ],
+          "protein_groups": 3
+        }
+      ]
+    },
+    {
+      "group": "GC051",
+      "day": "d15",
+      "cell_count": 85,
+      "protein_count": 79,
+      "genotype_count": 83,
+      "patterns": [
+        {
+          "genotype_sizes": [
+            1
+          ],
+          "protein_groups": 76
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1,
+            1,
+            2
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            2
+          ],
+          "protein_groups": 1
+        }
+      ]
+    },
+    {
+      "group": "GC052",
+      "day": "d15",
+      "cell_count": 87,
+      "protein_count": 75,
+      "genotype_count": 82,
+      "patterns": [
+        {
+          "genotype_sizes": [
+            1
+          ],
+          "protein_groups": 69
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1,
+            1
+          ],
+          "protein_groups": 2
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            2
+          ],
+          "protein_groups": 2
+        },
+        {
+          "genotype_sizes": [
+            4
+          ],
+          "protein_groups": 1
+        }
+      ]
+    },
+    {
+      "group": "GC053",
+      "day": "d20",
+      "cell_count": 25,
+      "protein_count": 22,
+      "genotype_count": 24,
+      "patterns": [
+        {
+          "genotype_sizes": [
+            1
+          ],
+          "protein_groups": 21
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1,
+            2
+          ],
+          "protein_groups": 1
+        }
+      ]
+    },
+    {
+      "group": "GC054",
+      "day": "d20",
+      "cell_count": 31,
+      "protein_count": 28,
+      "genotype_count": 31,
+      "patterns": [
+        {
+          "genotype_sizes": [
+            1
+          ],
+          "protein_groups": 25
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1
+          ],
+          "protein_groups": 3
+        }
+      ]
+    },
+    {
+      "group": "GC055",
+      "day": "d20",
+      "cell_count": 33,
+      "protein_count": 29,
+      "genotype_count": 31,
+      "patterns": [
+        {
+          "genotype_sizes": [
+            1
+          ],
+          "protein_groups": 27
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1,
+            2
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            2
+          ],
+          "protein_groups": 1
+        }
+      ]
+    },
+    {
+      "group": "GC056",
+      "day": "d20",
+      "cell_count": 39,
+      "protein_count": 39,
+      "genotype_count": 39,
+      "patterns": [
+        {
+          "genotype_sizes": [
+            1
+          ],
+          "protein_groups": 39
+        }
+      ]
+    },
+    {
+      "group": "GC057",
+      "day": "d20",
+      "cell_count": 45,
+      "protein_count": 34,
+      "genotype_count": 40,
+      "patterns": [
+        {
+          "genotype_sizes": [
+            1
+          ],
+          "protein_groups": 26
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1
+          ],
+          "protein_groups": 4
+        },
+        {
+          "genotype_sizes": [
+            1,
+            2
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            1,
+            3
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            2
+          ],
+          "protein_groups": 2
+        }
+      ]
+    },
+    {
+      "group": "GC058",
+      "day": "d20",
+      "cell_count": 49,
+      "protein_count": 39,
+      "genotype_count": 46,
+      "patterns": [
+        {
+          "genotype_sizes": [
+            1
+          ],
+          "protein_groups": 36
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            3
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            1,
+            2
+          ],
+          "protein_groups": 1
+        }
+      ]
+    },
+    {
+      "group": "GC059",
+      "day": "d20",
+      "cell_count": 53,
+      "protein_count": 48,
+      "genotype_count": 52,
+      "patterns": [
+        {
+          "genotype_sizes": [
+            1
+          ],
+          "protein_groups": 44
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1
+          ],
+          "protein_groups": 2
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1,
+            1
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            2
+          ],
+          "protein_groups": 1
+        }
+      ]
+    },
+    {
+      "group": "GC060",
+      "day": "d20",
+      "cell_count": 54,
+      "protein_count": 36,
+      "genotype_count": 41,
+      "patterns": [
+        {
+          "genotype_sizes": [
+            1
+          ],
+          "protein_groups": 33
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1,
+            1
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1,
+            4,
+            10
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            2
+          ],
+          "protein_groups": 1
+        }
+      ]
+    },
+    {
+      "group": "GC061",
+      "day": "d20",
+      "cell_count": 55,
+      "protein_count": 47,
+      "genotype_count": 52,
+      "patterns": [
+        {
+          "genotype_sizes": [
+            1
+          ],
+          "protein_groups": 44
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1,
+            1
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1,
+            1,
+            3
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            2
+          ],
+          "protein_groups": 1
+        }
+      ]
+    },
+    {
+      "group": "GC062",
+      "day": "d20",
+      "cell_count": 56,
+      "protein_count": 51,
+      "genotype_count": 55,
+      "patterns": [
+        {
+          "genotype_sizes": [
+            1
+          ],
+          "protein_groups": 48
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1,
+            1
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            1,
+            2
+          ],
+          "protein_groups": 1
+        }
+      ]
+    },
+    {
+      "group": "GC063",
+      "day": "d20",
+      "cell_count": 60,
+      "protein_count": 49,
+      "genotype_count": 55,
+      "patterns": [
+        {
+          "genotype_sizes": [
+            1
+          ],
+          "protein_groups": 46
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            4
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            1,
+            2
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            2
+          ],
+          "protein_groups": 1
+        }
+      ]
+    },
+    {
+      "group": "GC064",
+      "day": "d20",
+      "cell_count": 62,
+      "protein_count": 43,
+      "genotype_count": 53,
+      "patterns": [
+        {
+          "genotype_sizes": [
+            1
+          ],
+          "protein_groups": 37
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            3,
+            3
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1,
+            3
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            1,
+            2
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            2
+          ],
+          "protein_groups": 2
+        }
+      ]
+    },
+    {
+      "group": "GC065",
+      "day": "d20",
+      "cell_count": 66,
+      "protein_count": 44,
+      "genotype_count": 54,
+      "patterns": [
+        {
+          "genotype_sizes": [
+            1
+          ],
+          "protein_groups": 37
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1
+          ],
+          "protein_groups": 2
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            2,
+            6
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            1,
+            2
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            2
+          ],
+          "protein_groups": 2
+        },
+        {
+          "genotype_sizes": [
+            4
+          ],
+          "protein_groups": 1
+        }
+      ]
+    },
+    {
+      "group": "GC066",
+      "day": "d20",
+      "cell_count": 66,
+      "protein_count": 50,
+      "genotype_count": 57,
+      "patterns": [
+        {
+          "genotype_sizes": [
+            1
+          ],
+          "protein_groups": 40
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1
+          ],
+          "protein_groups": 3
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1,
+            1
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1,
+            2
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            2
+          ],
+          "protein_groups": 2
+        },
+        {
+          "genotype_sizes": [
+            3
+          ],
+          "protein_groups": 3
+        }
+      ]
+    },
+    {
+      "group": "GC067",
+      "day": "d20",
+      "cell_count": 68,
+      "protein_count": 49,
+      "genotype_count": 55,
+      "patterns": [
+        {
+          "genotype_sizes": [
+            1
+          ],
+          "protein_groups": 43
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1,
+            1
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1,
+            5
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            1,
+            4
+          ],
+          "protein_groups": 2
+        },
+        {
+          "genotype_sizes": [
+            2
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            3
+          ],
+          "protein_groups": 1
+        }
+      ]
+    },
+    {
+      "group": "GC068",
+      "day": "d20",
+      "cell_count": 69,
+      "protein_count": 68,
+      "genotype_count": 69,
+      "patterns": [
+        {
+          "genotype_sizes": [
+            1
+          ],
+          "protein_groups": 67
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1
+          ],
+          "protein_groups": 1
+        }
+      ]
+    },
+    {
+      "group": "GC069",
+      "day": "d20",
+      "cell_count": 70,
+      "protein_count": 61,
+      "genotype_count": 64,
+      "patterns": [
+        {
+          "genotype_sizes": [
+            1
+          ],
+          "protein_groups": 55
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1
+          ],
+          "protein_groups": 3
+        },
+        {
+          "genotype_sizes": [
+            2
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            3
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            4
+          ],
+          "protein_groups": 1
+        }
+      ]
+    },
+    {
+      "group": "GC070",
+      "day": "d20",
+      "cell_count": 70,
+      "protein_count": 63,
+      "genotype_count": 67,
+      "patterns": [
+        {
+          "genotype_sizes": [
+            1
+          ],
+          "protein_groups": 57
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1
+          ],
+          "protein_groups": 2
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1,
+            1
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            2
+          ],
+          "protein_groups": 3
+        }
+      ]
+    },
+    {
+      "group": "GC071",
+      "day": "d20",
+      "cell_count": 71,
+      "protein_count": 54,
+      "genotype_count": 62,
+      "patterns": [
+        {
+          "genotype_sizes": [
+            1
+          ],
+          "protein_groups": 47
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1
+          ],
+          "protein_groups": 2
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            2,
+            5
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            2
+          ],
+          "protein_groups": 4
+        }
+      ]
+    },
+    {
+      "group": "GC072",
+      "day": "d20",
+      "cell_count": 72,
+      "protein_count": 49,
+      "genotype_count": 58,
+      "patterns": [
+        {
+          "genotype_sizes": [
+            1
+          ],
+          "protein_groups": 43
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1,
+            1,
+            2
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1,
+            10
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            1,
+            2
+          ],
+          "protein_groups": 2
+        },
+        {
+          "genotype_sizes": [
+            1,
+            3
+          ],
+          "protein_groups": 1
+        }
+      ]
+    },
+    {
+      "group": "GC073",
+      "day": "d20",
+      "cell_count": 72,
+      "protein_count": 63,
+      "genotype_count": 69,
+      "patterns": [
+        {
+          "genotype_sizes": [
+            1
+          ],
+          "protein_groups": 57
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1
+          ],
+          "protein_groups": 3
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1,
+            2
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            1,
+            2
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            2
+          ],
+          "protein_groups": 1
+        }
+      ]
+    },
+    {
+      "group": "GC074",
+      "day": "d20",
+      "cell_count": 74,
+      "protein_count": 59,
+      "genotype_count": 66,
+      "patterns": [
+        {
+          "genotype_sizes": [
+            1
+          ],
+          "protein_groups": 52
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1
+          ],
+          "protein_groups": 2
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1,
+            1
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1,
+            5
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            1,
+            2
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            2
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            3
+          ],
+          "protein_groups": 1
+        }
+      ]
+    },
+    {
+      "group": "GC075",
+      "day": "d20",
+      "cell_count": 74,
+      "protein_count": 60,
+      "genotype_count": 68,
+      "patterns": [
+        {
+          "genotype_sizes": [
+            1
+          ],
+          "protein_groups": 54
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1,
+            2
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            1,
+            2
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            1,
+            3
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            3
+          ],
+          "protein_groups": 1
+        }
+      ]
+    },
+    {
+      "group": "GC076",
+      "day": "d20",
+      "cell_count": 75,
+      "protein_count": 61,
+      "genotype_count": 68,
+      "patterns": [
+        {
+          "genotype_sizes": [
+            1
+          ],
+          "protein_groups": 55
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1,
+            1
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1,
+            1,
+            2
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1,
+            3
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            2
+          ],
+          "protein_groups": 2
+        },
+        {
+          "genotype_sizes": [
+            3
+          ],
+          "protein_groups": 1
+        }
+      ]
+    },
+    {
+      "group": "GC077",
+      "day": "d20",
+      "cell_count": 75,
+      "protein_count": 68,
+      "genotype_count": 70,
+      "patterns": [
+        {
+          "genotype_sizes": [
+            1
+          ],
+          "protein_groups": 63
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1,
+            1
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            2
+          ],
+          "protein_groups": 3
+        },
+        {
+          "genotype_sizes": [
+            3
+          ],
+          "protein_groups": 1
+        }
+      ]
+    },
+    {
+      "group": "GC078",
+      "day": "d20",
+      "cell_count": 76,
+      "protein_count": 56,
+      "genotype_count": 66,
+      "patterns": [
+        {
+          "genotype_sizes": [
+            1
+          ],
+          "protein_groups": 45
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1
+          ],
+          "protein_groups": 3
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1,
+            1
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1,
+            1,
+            2
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1,
+            2
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            2
+          ],
+          "protein_groups": 3
+        },
+        {
+          "genotype_sizes": [
+            3
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            4
+          ],
+          "protein_groups": 1
+        }
+      ]
+    },
+    {
+      "group": "GC079",
+      "day": "d20",
+      "cell_count": 76,
+      "protein_count": 57,
+      "genotype_count": 67,
+      "patterns": [
+        {
+          "genotype_sizes": [
+            1
+          ],
+          "protein_groups": 47
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1
+          ],
+          "protein_groups": 3
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1,
+            2
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1,
+            4
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            1,
+            2
+          ],
+          "protein_groups": 3
+        },
+        {
+          "genotype_sizes": [
+            2
+          ],
+          "protein_groups": 2
+        }
+      ]
+    },
+    {
+      "group": "GC080",
+      "day": "d20",
+      "cell_count": 76,
+      "protein_count": 58,
+      "genotype_count": 66,
+      "patterns": [
+        {
+          "genotype_sizes": [
+            1
+          ],
+          "protein_groups": 47
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1,
+            1
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            1,
+            2
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            2
+          ],
+          "protein_groups": 5
+        },
+        {
+          "genotype_sizes": [
+            2,
+            2
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            3
+          ],
+          "protein_groups": 1
+        }
+      ]
+    },
+    {
+      "group": "GC081",
+      "day": "d20",
+      "cell_count": 76,
+      "protein_count": 70,
+      "genotype_count": 73,
+      "patterns": [
+        {
+          "genotype_sizes": [
+            1
+          ],
+          "protein_groups": 65
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1
+          ],
+          "protein_groups": 2
+        },
+        {
+          "genotype_sizes": [
+            1,
+            2
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            2
+          ],
+          "protein_groups": 2
+        }
+      ]
+    },
+    {
+      "group": "GC082",
+      "day": "d20",
+      "cell_count": 77,
+      "protein_count": 60,
+      "genotype_count": 63,
+      "patterns": [
+        {
+          "genotype_sizes": [
+            1
+          ],
+          "protein_groups": 55
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1
+          ],
+          "protein_groups": 2
+        },
+        {
+          "genotype_sizes": [
+            1,
+            13
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            2
+          ],
+          "protein_groups": 2
+        }
+      ]
+    },
+    {
+      "group": "GC083",
+      "day": "d20",
+      "cell_count": 77,
+      "protein_count": 67,
+      "genotype_count": 72,
+      "patterns": [
+        {
+          "genotype_sizes": [
+            1
+          ],
+          "protein_groups": 61
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1,
+            2
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            1,
+            2
+          ],
+          "protein_groups": 2
+        },
+        {
+          "genotype_sizes": [
+            2
+          ],
+          "protein_groups": 2
+        }
+      ]
+    },
+    {
+      "group": "GC084",
+      "day": "d20",
+      "cell_count": 77,
+      "protein_count": 69,
+      "genotype_count": 74,
+      "patterns": [
+        {
+          "genotype_sizes": [
+            1
+          ],
+          "protein_groups": 65
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1,
+            2
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            2
+          ],
+          "protein_groups": 2
+        }
+      ]
+    },
+    {
+      "group": "GC085",
+      "day": "d20",
+      "cell_count": 78,
+      "protein_count": 61,
+      "genotype_count": 69,
+      "patterns": [
+        {
+          "genotype_sizes": [
+            1
+          ],
+          "protein_groups": 55
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1
+          ],
+          "protein_groups": 3
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1,
+            8
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            3
+          ],
+          "protein_groups": 1
+        }
+      ]
+    },
+    {
+      "group": "GC086",
+      "day": "d20",
+      "cell_count": 78,
+      "protein_count": 65,
+      "genotype_count": 75,
+      "patterns": [
+        {
+          "genotype_sizes": [
+            1
+          ],
+          "protein_groups": 63
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            2
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1,
+            1,
+            3
+          ],
+          "protein_groups": 1
+        }
+      ]
+    },
+    {
+      "group": "GC087",
+      "day": "d20",
+      "cell_count": 78,
+      "protein_count": 66,
+      "genotype_count": 72,
+      "patterns": [
+        {
+          "genotype_sizes": [
+            1
+          ],
+          "protein_groups": 60
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1,
+            1,
+            1,
+            3
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            1,
+            2
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            2
+          ],
+          "protein_groups": 3
+        }
+      ]
+    },
+    {
+      "group": "GC088",
+      "day": "d20",
+      "cell_count": 80,
+      "protein_count": 66,
+      "genotype_count": 73,
+      "patterns": [
+        {
+          "genotype_sizes": [
+            1
+          ],
+          "protein_groups": 61
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1,
+            1,
+            1,
+            5
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1,
+            2
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            2
+          ],
+          "protein_groups": 2
+        }
+      ]
+    },
+    {
+      "group": "GC089",
+      "day": "d20",
+      "cell_count": 81,
+      "protein_count": 50,
+      "genotype_count": 63,
+      "patterns": [
+        {
+          "genotype_sizes": [
+            1
+          ],
+          "protein_groups": 45
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            2,
+            2,
+            2,
+            10
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1,
+            1,
+            5
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            2
+          ],
+          "protein_groups": 2
+        }
+      ]
+    },
+    {
+      "group": "GC090",
+      "day": "d20",
+      "cell_count": 81,
+      "protein_count": 68,
+      "genotype_count": 73,
+      "patterns": [
+        {
+          "genotype_sizes": [
+            1
+          ],
+          "protein_groups": 63
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1
+          ],
+          "protein_groups": 2
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1,
+            4
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            1,
+            5
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            2
+          ],
+          "protein_groups": 1
+        }
+      ]
+    },
+    {
+      "group": "GC091",
+      "day": "d20",
+      "cell_count": 82,
+      "protein_count": 59,
+      "genotype_count": 72,
+      "patterns": [
+        {
+          "genotype_sizes": [
+            1
+          ],
+          "protein_groups": 51
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1
+          ],
+          "protein_groups": 2
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1,
+            1,
+            1,
+            3
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1,
+            3
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            1,
+            2
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            1,
+            4
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            3
+          ],
+          "protein_groups": 1
+        }
+      ]
+    },
+    {
+      "group": "GC092",
+      "day": "d20",
+      "cell_count": 82,
+      "protein_count": 68,
+      "genotype_count": 75,
+      "patterns": [
+        {
+          "genotype_sizes": [
+            1
+          ],
+          "protein_groups": 61
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1,
+            1
+          ],
+          "protein_groups": 2
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1,
+            4
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            2
+          ],
+          "protein_groups": 2
+        },
+        {
+          "genotype_sizes": [
+            3
+          ],
+          "protein_groups": 1
+        }
+      ]
+    },
+    {
+      "group": "GC093",
+      "day": "d20",
+      "cell_count": 82,
+      "protein_count": 73,
+      "genotype_count": 80,
+      "patterns": [
+        {
+          "genotype_sizes": [
+            1
+          ],
+          "protein_groups": 67
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1
+          ],
+          "protein_groups": 4
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            3
+          ],
+          "protein_groups": 1
+        }
+      ]
+    },
+    {
+      "group": "GC094",
+      "day": "d20",
+      "cell_count": 83,
+      "protein_count": 52,
+      "genotype_count": 72,
+      "patterns": [
+        {
+          "genotype_sizes": [
+            1
+          ],
+          "protein_groups": 48
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            2,
+            9
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1,
+            2
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            1,
+            2
+          ],
+          "protein_groups": 1
+        }
+      ]
+    },
+    {
+      "group": "GC095",
+      "day": "d20",
+      "cell_count": 83,
+      "protein_count": 68,
+      "genotype_count": 77,
+      "patterns": [
+        {
+          "genotype_sizes": [
+            1
+          ],
+          "protein_groups": 60
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1
+          ],
+          "protein_groups": 3
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1,
+            1
+          ],
+          "protein_groups": 2
+        },
+        {
+          "genotype_sizes": [
+            1,
+            2
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            1,
+            3
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            4
+          ],
+          "protein_groups": 1
+        }
+      ]
+    },
+    {
+      "group": "GC096",
+      "day": "d20",
+      "cell_count": 83,
+      "protein_count": 72,
+      "genotype_count": 80,
+      "patterns": [
+        {
+          "genotype_sizes": [
+            1
+          ],
+          "protein_groups": 65
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1
+          ],
+          "protein_groups": 4
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1,
+            1
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1,
+            3
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            2
+          ],
+          "protein_groups": 1
+        }
+      ]
+    },
+    {
+      "group": "GC097",
+      "day": "d20",
+      "cell_count": 84,
+      "protein_count": 55,
+      "genotype_count": 68,
+      "patterns": [
+        {
+          "genotype_sizes": [
+            1
+          ],
+          "protein_groups": 44
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1
+          ],
+          "protein_groups": 2
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1,
+            1
+          ],
+          "protein_groups": 2
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1,
+            1,
+            4
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1,
+            2
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            1,
+            3
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            1,
+            8
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            2
+          ],
+          "protein_groups": 3
+        }
+      ]
+    },
+    {
+      "group": "GC098",
+      "day": "d20",
+      "cell_count": 84,
+      "protein_count": 59,
+      "genotype_count": 64,
+      "patterns": [
+        {
+          "genotype_sizes": [
+            1
+          ],
+          "protein_groups": 54
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1,
+            1,
+            1,
+            14
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            2
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            2,
+            2
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            3
+          ],
+          "protein_groups": 2
+        }
+      ]
+    },
+    {
+      "group": "GC099",
+      "day": "d20",
+      "cell_count": 84,
+      "protein_count": 64,
+      "genotype_count": 76,
+      "patterns": [
+        {
+          "genotype_sizes": [
+            1
+          ],
+          "protein_groups": 56
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1,
+            1,
+            4
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1,
+            2
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            1,
+            2
+          ],
+          "protein_groups": 2
+        },
+        {
+          "genotype_sizes": [
+            2
+          ],
+          "protein_groups": 2
+        }
+      ]
+    },
+    {
+      "group": "GC100",
+      "day": "d20",
+      "cell_count": 84,
+      "protein_count": 65,
+      "genotype_count": 75,
+      "patterns": [
+        {
+          "genotype_sizes": [
+            1
+          ],
+          "protein_groups": 56
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1,
+            1
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1,
+            1,
+            3
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1,
+            2,
+            2
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            1,
+            2
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            2
+          ],
+          "protein_groups": 4
+        }
+      ]
+    },
+    {
+      "group": "GC101",
+      "day": "d20",
+      "cell_count": 84,
+      "protein_count": 68,
+      "genotype_count": 77,
+      "patterns": [
+        {
+          "genotype_sizes": [
+            1
+          ],
+          "protein_groups": 61
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1
+          ],
+          "protein_groups": 3
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1,
+            1,
+            3,
+            3
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1,
+            2
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            2
+          ],
+          "protein_groups": 2
+        }
+      ]
+    },
+    {
+      "group": "GC102",
+      "day": "d20",
+      "cell_count": 84,
+      "protein_count": 73,
+      "genotype_count": 80,
+      "patterns": [
+        {
+          "genotype_sizes": [
+            1
+          ],
+          "protein_groups": 66
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1
+          ],
+          "protein_groups": 4
+        },
+        {
+          "genotype_sizes": [
+            1,
+            2
+          ],
+          "protein_groups": 2
+        },
+        {
+          "genotype_sizes": [
+            1,
+            3
+          ],
+          "protein_groups": 1
+        }
+      ]
+    },
+    {
+      "group": "GC103",
+      "day": "d20",
+      "cell_count": 84,
+      "protein_count": 74,
+      "genotype_count": 81,
+      "patterns": [
+        {
+          "genotype_sizes": [
+            1
+          ],
+          "protein_groups": 68
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1
+          ],
+          "protein_groups": 3
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1,
+            1,
+            1,
+            2
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            2
+          ],
+          "protein_groups": 2
+        }
+      ]
+    },
+    {
+      "group": "GC104",
+      "day": "d20",
+      "cell_count": 85,
+      "protein_count": 60,
+      "genotype_count": 70,
+      "patterns": [
+        {
+          "genotype_sizes": [
+            1
+          ],
+          "protein_groups": 53
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1
+          ],
+          "protein_groups": 3
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1,
+            1,
+            2,
+            6
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1,
+            2
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            1,
+            7
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            3
+          ],
+          "protein_groups": 1
+        }
+      ]
+    },
+    {
+      "group": "GC105",
+      "day": "d20",
+      "cell_count": 85,
+      "protein_count": 63,
+      "genotype_count": 75,
+      "patterns": [
+        {
+          "genotype_sizes": [
+            1
+          ],
+          "protein_groups": 57
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1,
+            1,
+            1,
+            5
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1,
+            1,
+            2
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1,
+            1,
+            4
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            1,
+            2
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            2
+          ],
+          "protein_groups": 1
+        }
+      ]
+    },
+    {
+      "group": "GC106",
+      "day": "d20",
+      "cell_count": 85,
+      "protein_count": 68,
+      "genotype_count": 75,
+      "patterns": [
+        {
+          "genotype_sizes": [
+            1
+          ],
+          "protein_groups": 57
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1
+          ],
+          "protein_groups": 2
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1,
+            1
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1,
+            2
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            1,
+            4
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            2
+          ],
+          "protein_groups": 6
+        }
+      ]
+    },
+    {
+      "group": "GC107",
+      "day": "d20",
+      "cell_count": 86,
+      "protein_count": 72,
+      "genotype_count": 77,
+      "patterns": [
+        {
+          "genotype_sizes": [
+            1
+          ],
+          "protein_groups": 63
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1
+          ],
+          "protein_groups": 2
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1,
+            2
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            1,
+            3
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            2
+          ],
+          "protein_groups": 4
+        },
+        {
+          "genotype_sizes": [
+            3
+          ],
+          "protein_groups": 1
+        }
+      ]
+    },
+    {
+      "group": "GC108",
+      "day": "d20",
+      "cell_count": 87,
+      "protein_count": 73,
+      "genotype_count": 81,
+      "patterns": [
+        {
+          "genotype_sizes": [
+            1
+          ],
+          "protein_groups": 67
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1
+          ],
+          "protein_groups": 2
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1,
+            1
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1,
+            1,
+            1,
+            4
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            2
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            3
+          ],
+          "protein_groups": 1
+        }
+      ]
+    },
+    {
+      "group": "GC109",
+      "day": "d20",
+      "cell_count": 87,
+      "protein_count": 76,
+      "genotype_count": 84,
+      "patterns": [
+        {
+          "genotype_sizes": [
+            1
+          ],
+          "protein_groups": 67
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1
+          ],
+          "protein_groups": 7
+        },
+        {
+          "genotype_sizes": [
+            1,
+            3
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            2
+          ],
+          "protein_groups": 1
+        }
+      ]
+    },
+    {
+      "group": "GC110",
+      "day": "d20",
+      "cell_count": 88,
+      "protein_count": 63,
+      "genotype_count": 75,
+      "patterns": [
+        {
+          "genotype_sizes": [
+            1
+          ],
+          "protein_groups": 55
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1
+          ],
+          "protein_groups": 4
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1,
+            1
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1,
+            1,
+            11
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1,
+            2,
+            2
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            2
+          ],
+          "protein_groups": 1
+        }
+      ]
+    },
+    {
+      "group": "GC111",
+      "day": "d20",
+      "cell_count": 88,
+      "protein_count": 67,
+      "genotype_count": 75,
+      "patterns": [
+        {
+          "genotype_sizes": [
+            1
+          ],
+          "protein_groups": 62
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            2,
+            2,
+            8
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            1,
+            2
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            2
+          ],
+          "protein_groups": 3
+        }
+      ]
+    },
+    {
+      "group": "GC112",
+      "day": "d20",
+      "cell_count": 88,
+      "protein_count": 68,
+      "genotype_count": 79,
+      "patterns": [
+        {
+          "genotype_sizes": [
+            1
+          ],
+          "protein_groups": 61
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1,
+            1
+          ],
+          "protein_groups": 2
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1,
+            1,
+            2
+          ],
+          "protein_groups": 2
+        },
+        {
+          "genotype_sizes": [
+            1,
+            4
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            2
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            4
+          ],
+          "protein_groups": 1
+        }
+      ]
+    },
+    {
+      "group": "GC113",
+      "day": "d20",
+      "cell_count": 89,
+      "protein_count": 67,
+      "genotype_count": 78,
+      "patterns": [
+        {
+          "genotype_sizes": [
+            1
+          ],
+          "protein_groups": 59
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1
+          ],
+          "protein_groups": 2
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1,
+            1
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1,
+            1,
+            4
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            1,
+            7
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            2
+          ],
+          "protein_groups": 2
+        }
+      ]
+    },
+    {
+      "group": "GC114",
+      "day": "d20",
+      "cell_count": 89,
+      "protein_count": 72,
+      "genotype_count": 75,
+      "patterns": [
+        {
+          "genotype_sizes": [
+            1
+          ],
+          "protein_groups": 65
+        },
+        {
+          "genotype_sizes": [
+            1,
+            2
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            1,
+            4
+          ],
+          "protein_groups": 2
+        },
+        {
+          "genotype_sizes": [
+            2
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            3
+          ],
+          "protein_groups": 3
+        }
+      ]
+    },
+    {
+      "group": "GC115",
+      "day": "d20",
+      "cell_count": 89,
+      "protein_count": 75,
+      "genotype_count": 86,
+      "patterns": [
+        {
+          "genotype_sizes": [
+            1
+          ],
+          "protein_groups": 64
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1
+          ],
+          "protein_groups": 7
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1,
+            1
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            1,
+            2
+          ],
+          "protein_groups": 2
+        },
+        {
+          "genotype_sizes": [
+            2
+          ],
+          "protein_groups": 1
+        }
+      ]
+    },
+    {
+      "group": "GC116",
+      "day": "d20",
+      "cell_count": 89,
+      "protein_count": 76,
+      "genotype_count": 84,
+      "patterns": [
+        {
+          "genotype_sizes": [
+            1
+          ],
+          "protein_groups": 69
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1
+          ],
+          "protein_groups": 3
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1,
+            1,
+            1,
+            3
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            1,
+            2
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            2
+          ],
+          "protein_groups": 2
+        }
+      ]
+    },
+    {
+      "group": "GC117",
+      "day": "d20",
+      "cell_count": 89,
+      "protein_count": 77,
+      "genotype_count": 82,
+      "patterns": [
+        {
+          "genotype_sizes": [
+            1
+          ],
+          "protein_groups": 69
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1
+          ],
+          "protein_groups": 3
+        },
+        {
+          "genotype_sizes": [
+            1,
+            2
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            1,
+            4
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            2
+          ],
+          "protein_groups": 3
+        }
+      ]
+    },
+    {
+      "group": "GC118",
+      "day": "d20",
+      "cell_count": 90,
+      "protein_count": 68,
+      "genotype_count": 80,
+      "patterns": [
+        {
+          "genotype_sizes": [
+            1
+          ],
+          "protein_groups": 57
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1,
+            1,
+            2
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1,
+            2
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            1,
+            2
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            1,
+            3
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            2
+          ],
+          "protein_groups": 5
+        }
+      ]
+    },
+    {
+      "group": "GC119",
+      "day": "d20",
+      "cell_count": 94,
+      "protein_count": 78,
+      "genotype_count": 89,
+      "patterns": [
+        {
+          "genotype_sizes": [
+            1
+          ],
+          "protein_groups": 70
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1
+          ],
+          "protein_groups": 3
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1,
+            1
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1,
+            1,
+            2,
+            2
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            1,
+            1,
+            2
+          ],
+          "protein_groups": 1
+        },
+        {
+          "genotype_sizes": [
+            2
+          ],
+          "protein_groups": 2
+        }
+      ]
+    }
+  ],
+  "source_key_sha256": "1a1abb5f82ff5e519fa7f8d9eb767a6b380c2d6da746b136cdb40f028a6713fe",
+  "source_center_table_sha256": "4fa92047c93654bd43264db6cf767cf2fc22ba5a39f67f5f0bbe8bb11ca3f897"
+}
