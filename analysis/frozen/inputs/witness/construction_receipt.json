@@ -1,0 +1,52 @@
+{
+  "pool_day_feasibility": true,
+  "pool_day_candidate_types": 1000,
+  "independent_control_draws": 512,
+  "center_feasibility_1": true,
+  "center_attempts_1": 6,
+  "center_failure_by_local_shape_1": {
+    "singleton_flow": 4,
+    "(2, 2, 1)": 1
+  },
+  "center_feasibility_2": true,
+  "center_attempts_2": 1,
+  "center_failure_by_local_shape_2": {},
+  "globally_compatible_initial_completion": true,
+  "globally_compatible_swapped_completion": true,
+  "swap_attempts": 2,
+  "risk_difference_exact": "-148167796648425109657433/4401535178773920527247620790000",
+  "risk_difference_decimal": -3.3662754159719864e-08,
+  "full_risk_check": "passed",
+  "risk_exact": [
+    "619368592937415935606456362226347513446796062027306450078811137563282640548102639/1237114387583787581717219019274205690933137846905657148051852299237848293008960000",
+    "619368551292738438921018539349575067209186336346572808892635572651750427829327247/1237114387583787581717219019274205690933137846905657148051852299237848293008960000"
+  ],
+  "risk_decimal": [
+    0.5006558804534695,
+    0.5006558467907154
+  ],
+  "exact_design_allocations": [
+    [
+      8,
+      12,
+      "442/1093"
+    ],
+    [
+      9,
+      11,
+      "651/1093"
+    ]
+  ],
+  "exchanged_hypothetical_genotype_counts": [
+    [
+      1,
+      0
+    ],
+    [
+      2,
+      2
+    ]
+  ],
+  "hypothetical_centers_affected": 2,
+  "synthetic_witness_sha256": "f37e19b7215229c77e206b473b634046586b8c78349471d7f56fa0a28598c0ba"
+}
