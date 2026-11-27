@@ -1,0 +1,128 @@
+{
+  "schema": 1,
+  "historical_source_subset": {
+    "archived_file": "finite_sampling_all_depths.csv",
+    "bytes": 157206,
+    "sha256": "1c63b12adea625be127f9b62b49e90bb28b8c42a608796ffb13cacb5d8e25243",
+    "selector": "depth=fixed_20 and group in pooled,d15,d20",
+    "fields": [
+      "group",
+      "depth",
+      "detect_probability",
+      "expected_difference"
+    ],
+    "rows": 3
+  },
+  "members": [
+    {
+      "path": "code/compare.py",
+      "bytes": 10841,
+      "sha256": "979f85426370f2172c1adec981a201de286bb4b28a87c4b4c0d303e599f1f97f"
+    },
+    {
+      "path": "code/depth_witness.py",
+      "bytes": 2606,
+      "sha256": "748852b84115befea3599633daa38c71cfa8b5012d9fc9277825fe170ae4c303"
+    },
+    {
+      "path": "code/pair_mechanism.py",
+      "bytes": 20814,
+      "sha256": "27102a191f4f562af25f62487badb6c8e73e0a349b00c3dd819c062f6e55c117"
+    },
+    {
+      "path": "code/sharp_bounds.py",
+      "bytes": 13997,
+      "sha256": "bf65e3018440dc4cbe2ff98ddda1f5179aa82ced55e508ada78236281ad0930b"
+    },
+    {
+      "path": "code/verify.py",
+      "bytes": 7952,
+      "sha256": "d98700a1adea2c090ab987b76c859cd6eb039a5aec0e098d0e58d378accdb152"
+    },
+    {
+      "path": "inputs/cohort_spectra.json",
+      "bytes": 135722,
+      "sha256": "8b0b4ac5446a5de28d47f45b6e7ee52719c844f1b7dfae89aa802d14c2f576c0"
+    },
+    {
+      "path": "inputs/historical/finite_sampling_all_depths.csv",
+      "bytes": 769,
+      "sha256": "1eda7a593068d92d850485839bd4190480f3da84c2b960df4c90aa7c50328e72"
+    },
+    {
+      "path": "inputs/historical/matched_depth_mixtures.csv",
+      "bytes": 13074,
+      "sha256": "f7a258d5cf97cc2dba265ffea060dda49d2603c77f9a2b97555d070feaee4ccb"
+    },
+    {
+      "path": "inputs/witness/construction_receipt.json",
+      "bytes": 1517,
+      "sha256": "57ae06ef53905d748761030638c08457018d1113715bb9544dcf703b9a90b736"
+    },
+    {
+      "path": "inputs/witness/synthetic_count_witness.json",
+      "bytes": 110111,
+      "sha256": "f37e19b7215229c77e206b473b634046586b8c78349471d7f56fa0a28598c0ba"
+    },
+    {
+      "path": "reference/baselines/center_conditioned_comparators.csv",
+      "bytes": 101183,
+      "sha256": "ada3735451cf5d558d14491faae2416e4aca2f0f153208aed8bb33bd066e63c2"
+    },
+    {
+      "path": "reference/baselines/sampling_comparators.csv",
+      "bytes": 68232,
+      "sha256": "34f8825c293036d41a57c96231707483ddcf24a2d0558103cb0af7ea2daf6e63"
+    },
+    {
+      "path": "reference/baselines/sampling_comparators_summary.json",
+      "bytes": 10945,
+      "sha256": "6599c0cb332d67848c23a78a2a261757a108e120aaa47ef14afbf9edb17fb105"
+    },
+    {
+      "path": "reference/depth_differences.csv",
+      "bytes": 1569,
+      "sha256": "76baf97fbe6a35dcd711be31172d55e53e96b52bf8bcdc30c81d4981ad302029"
+    },
+    {
+      "path": "reference/mechanism/depth20_summary.csv",
+      "bytes": 20822,
+      "sha256": "99cdaf66a13bf8a89f41ac2ed83032177017c5ccaaaa54df5f42e3424f009678"
+    },
+    {
+      "path": "reference/mechanism/mechanism_by_depth.csv",
+      "bytes": 250350,
+      "sha256": "cf515081711186e0d4dd19cde70aeb816f8140687635b0e214635b02dcb64cd8"
+    },
+    {
+      "path": "reference/mechanism/pair_location.csv",
+      "bytes": 349,
+      "sha256": "78de2eac5725dc9385a08ed6997486589def3ee1b9f4c3effeca6411ee4ec760"
+    },
+    {
+      "path": "reference/mechanism/summary.json",
+      "bytes": 98730,
+      "sha256": "438b74c7d85c4ba204cd45a7242fdf8ec22e4860006a6bb5ede85be23330a5f1"
+    },
+    {
+      "path": "reference/mechanism/two_day_by_depth.csv",
+      "bytes": 13812,
+      "sha256": "f09ef6d2b1ec7b10304c24b8440ef74e6afba4b1a5c7a38867fdd729b5da0ae5"
+    },
+    {
+      "path": "reference/overlap_bounds.csv",
+      "bytes": 15199,
+      "sha256": "6eb541094ee013f834356d9d60686c12588a0eb17442f36c8549cbfea0a0d8e1"
+    },
+    {
+      "path": "reference/verification_receipt.json",
+      "bytes": 1215,
+      "sha256": "d160189e108a1a6107270df8764a9dab7d74dc9576109d7b92e6f32c5daca6e1"
+    },
+    {
+      "path": "replay.py",
+      "bytes": 3439,
+      "sha256": "231c3ac196da46b6ae26316614da54a1382c88b97ccbf16a4f9b8e1873052654"
+    }
+  ]
+}
