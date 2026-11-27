@@ -1,0 +1,4 @@
+population,cells,centers,total_alias_pairs,within_center_pairs,across_centers_same_day_pairs,across_days_pairs,within_center_pair_share,within_center_pair_share_decimal
+pooled,8744,119,17470,3820,7260,6390,382/1747,0.21866056096164854
+d15,3758,52,7161,1764,5397,0,84/341,0.24633431085043989
+d20,4986,67,3919,2056,1863,0,2056/3919,0.5246236284766522
